@@ -1,0 +1,4 @@
+{"name":"rugbydarbhanga-backend","private":true,"version":"1.0.0","type":"module",
+"description":"Backend API + D1 for Rugby Association of Darbhanga (Cloudflare Worker, free tier)",
+"scripts":{"deploy":"npx wrangler deploy","dev":"npx wrangler dev"},
+"devDependencies":{"wrangler":"^3.0.0"}}

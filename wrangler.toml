@@ -1,0 +1,8 @@
+name = "rugbydarbhangabackend"
+compatibility_date = "2025-07-18"
+main = "src/index.js"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rugbydarbhangadb"
+database_id = "ab55287c-a240-4698-b868-dee624f371c2"
